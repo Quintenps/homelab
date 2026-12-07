@@ -5,7 +5,7 @@ resources:
   - namespace.yaml
   - storage-pvc.yaml
   - storage-pv.yaml
-  - sabnzbd/manifests.yaml
+  - nzbget/manifests.yaml
   - sonarr/manifests.yaml
   - radarr/manifests.yaml
   - qbittorrent/manifests.yaml

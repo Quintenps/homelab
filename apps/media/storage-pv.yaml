@@ -40,7 +40,7 @@ spec:
 apiVersion: v1
 kind: PersistentVolume
 metadata:
-  name: sabnzbd-config-pv
+  name: nzbget-config-pv
 spec:
   capacity:
     storage: 10Gi
@@ -48,7 +48,7 @@ spec:
     - ReadWriteOnce
   persistentVolumeReclaimPolicy: Retain
   hostPath:
-    path: /data/services/sabnzbd/config
+    path: /data/services/nzbget/config
 ---
 apiVersion: v1
 kind: PersistentVolume
@@ -91,16 +91,3 @@ spec:
   hostPath:
     path: /data/media
 ---
-apiVersion: v1
-kind: PersistentVolume
-metadata:
-  name: sabnzbd-incomplete-downloads-pv
-spec:
-  capacity:
-    storage: 150Gi
-  accessModes:
-    - ReadWriteOnce
-  persistentVolumeReclaimPolicy: Retain
-  storageClassName: local-path
-  hostPath:
-    path: /data/services/sabnzbd/incomplete-downloads
