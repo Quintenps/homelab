@@ -10,3 +10,9 @@ The purpose of my homelab is to learn and to have fun. I run this setup to explo
 - Homeserver: apollo
 - Hardware: Dell OptiPlex 3050 Micro
 - Kubernetes: k3s
+
+## Bazarr
+
+Before deploying, create `/data/services/bazarr/config` on the Kubernetes node
+with write access for UID and GID 1000. Keep this directory on local storage,
+not NFS, because Bazarr's SQLite database does not support NFS.

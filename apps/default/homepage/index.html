@@ -149,6 +149,10 @@
             --service-accent: #bd8991;
         }
 
+        .service-card.bazarr {
+            --service-accent: #b5a46e;
+        }
+
         .service-card.nzbget {
             --service-accent: #bd986c;
         }
@@ -262,7 +266,7 @@
         <section class="category" aria-labelledby="library-heading">
             <div class="category-heading">
                 <h2 id="library-heading">Library</h2>
-                <span class="category-description">TV &amp; movies</span>
+                <span class="category-description">TV, movies &amp; subtitles</span>
             </div>
             <div class="services-grid">
                 <a href="#" data-service="sonarr" data-port="8989" class="service-card sonarr" title="Sonarr - TV series management">
@@ -277,6 +281,13 @@
                         <span class="service-name">Radarr</span>
                     </span>
                     <span class="service-port">7878</span>
+                    <span class="service-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+                <a href="#" data-service="bazarr" data-port="6767" class="service-card bazarr" title="Bazarr - Subtitle management">
+                    <span class="service-meta">
+                        <span class="service-name">Bazarr</span>
+                    </span>
+                    <span class="service-port">6767</span>
                     <span class="service-arrow" aria-hidden="true">&nearr;</span>
                 </a>
             </div>

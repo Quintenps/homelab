@@ -8,5 +8,6 @@ resources:
   - nzbget/manifests.yaml
   - sonarr/manifests.yaml
   - radarr/manifests.yaml
+  - bazarr/manifests.yaml
   - qbittorrent/manifests.yaml
   - plex/manifests.yaml
